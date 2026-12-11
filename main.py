@@ -4,9 +4,9 @@
 from pathlib import Path
 
 LINE = (
-    "Char cabbage wedges 4 minutes a side in a ripping-hot dry pan until "
-    "edges blacken, spoon over foaming brown butter and lemon juice, serve "
-    "steaming and glossy."
+    "Char cabbage wedges 4 min a side in a ripping-hot dry pan until edges "
+    "blacken, centers silky-tender, drench in foaming brown butter and "
+    "lemon, glossy, steaming."
 )
 
 
